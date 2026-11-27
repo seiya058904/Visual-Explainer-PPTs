@@ -93,7 +93,7 @@ Raw screenshots and test reports remain local process evidence in `.codex/`; thi
 
 The gallery uses a paper/ink editorial composition, large serif hierarchy, restrained GSAP entry animation and individually captured deck covers. Hallmark, Impeccable and GSAP guidance informed the gallery; the deck system remains guizang. [Desktop screenshot](../images/gallery-1600x900.webp), [mobile screenshot](../images/gallery-390x844.webp), [maintenance workflow](gallery-maintenance.md).
 
-G0: [Skill verification](guizang-skill-upgrade.md) records the actual loaded path `D:/xia zai/AI project/ppt/.codex/skills/guizang-ppt-skill`. Before and after are the same upstream main commit `c91369c449d34755d320a8b81d0734000d99d1ab`; an unnecessary reinstall was skipped. Official main was rechecked before release.
+G0: [Skill verification](guizang-skill-upgrade.md) records the actual loaded path `.codex/skills/guizang-ppt-skill`. Before and after are the same upstream main commit `c91369c449d34755d320a8b81d0734000d99d1ab`; an unnecessary reinstall was skipped. Official main was rechecked before release.
 
 Commands actually run (raw output remains local):
 

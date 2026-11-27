@@ -31,7 +31,7 @@
 - Produces a runnable HTML deck containing the template’s navigation, overview, presenter mode, WebGL background, and empty slide insertion point.
 - The later slide tasks consume the `<!-- SLIDES_HERE -->` marker and `window.__SPEAKER_NOTES__` array.
 
-- [ ] Create the dated project directory and copy `C:\Users\admin\.codex\skills\guizang-ppt-skill\assets\template.html` to `index.html`; do not copy the Swiss template.
+- [ ] Create the dated project directory and copy `<skill-dir>/assets/template.html` to `index.html`; do not copy the Swiss template.
 - [ ] Replace the document title with `天气预报开始不再只靠方程 · AI Weather` and replace the six theme variables with the Indigo Porcelain preset:
 
 ```css
@@ -106,7 +106,7 @@ rg -n '<title>.*</title>|模板必填|\[必填\]|data-slide-id|class="slide' $p
 - [ ] Run the presenter validator with a 30-minute target:
 
 ```powershell
-node 'C:\Users\admin\.codex\skills\guizang-ppt-skill\scripts\validate-presenter-mode.mjs' '2026-08-14-ai-weather-learning-the-atmosphere/index.html' --target-minutes 30
+node '<skill-dir>/scripts/validate-presenter-mode.mjs' '2026-08-14-ai-weather-learning-the-atmosphere/index.html' --target-minutes 30
 ```
 
 - [ ] Only after all checks pass, report the project as `待审核`; do not copy it to `ppt-collection/`.

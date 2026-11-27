@@ -50,7 +50,7 @@
     "records": [
       {
         "id": "elevator",
-        "file": "D:\\xia zai\\AI project\\ppt-gallery\\.codex\\final-accepted-candidates\\elevator.html",
+        "file": "<local-workspace>/.codex/final-accepted-candidates/elevator.html",
         "sha256": "3fa3de236560b5fffb85a21edae0d5d13eb1b90cbb894608cf3d48216b6e0939",
         "currentHashMatches": true,
         "pageCount": 10,
@@ -72,7 +72,7 @@
       },
       {
         "id": "2026-08-30-soap-translating-oil",
-        "file": "D:\\xia zai\\AI project\\ppt-gallery\\.codex\\pending-standalone-final\\2026-08-30-soap-translating-oil.html",
+        "file": "<local-workspace>/.codex/pending-standalone-final/2026-08-30-soap-translating-oil.html",
         "sha256": "47f14214f61f16ac67435fa5b5f5d8b0830eb8c1a88aa7702f2e2db9d73a96b7",
         "currentHashMatches": true,
         "pageCount": 11,
@@ -85,11 +85,11 @@
           "visible": true,
           "iframes": [
             {
-              "src": "file:///D:/xia%20zai/AI%20project/ppt-gallery/.codex/pending-standalone-final/2026-08-30-soap-translating-oil.html?mode=preview&session=7zerdlneebu&slide=1",
+              "src": "file://<local-workspace>/.codex/pending-standalone-final/2026-08-30-soap-translating-oil.html?mode=preview&session=7zerdlneebu&slide=1",
               "loaded": true
             },
             {
-              "src": "file:///D:/xia%20zai/AI%20project/ppt-gallery/.codex/pending-standalone-final/2026-08-30-soap-translating-oil.html?mode=preview&session=7zerdlneebu&slide=2",
+              "src": "file://<local-workspace>/.codex/pending-standalone-final/2026-08-30-soap-translating-oil.html?mode=preview&session=7zerdlneebu&slide=2",
               "loaded": true
             }
           ],
@@ -104,7 +104,7 @@
       },
       {
         "id": "active-noise-cancellation-fighting-sound-with-sound",
-        "file": "D:\\xia zai\\AI project\\ppt-gallery\\.codex\\final-accepted-candidates\\active-noise-cancellation-fighting-sound-with-sound.html",
+        "file": "<local-workspace>/.codex/final-accepted-candidates/active-noise-cancellation-fighting-sound-with-sound.html",
         "sha256": "7a552eb77bc240e19dad0a6f6f8b682c61e17e44a08d464c462d213f02b42cdf",
         "currentHashMatches": true,
         "pageCount": 15,
@@ -117,11 +117,11 @@
           "visible": true,
           "iframes": [
             {
-              "src": "file:///D:/xia%20zai/AI%20project/ppt-gallery/.codex/final-accepted-candidates/active-noise-cancellation-fighting-sound-with-sound.html?mode=preview&session=ymujuhy72h&slide=1",
+              "src": "file://<local-workspace>/.codex/final-accepted-candidates/active-noise-cancellation-fighting-sound-with-sound.html?mode=preview&session=ymujuhy72h&slide=1",
               "loaded": true
             },
             {
-              "src": "file:///D:/xia%20zai/AI%20project/ppt-gallery/.codex/final-accepted-candidates/active-noise-cancellation-fighting-sound-with-sound.html?mode=preview&session=ymujuhy72h&slide=2",
+              "src": "file://<local-workspace>/.codex/final-accepted-candidates/active-noise-cancellation-fighting-sound-with-sound.html?mode=preview&session=ymujuhy72h&slide=2",
               "loaded": true
             }
           ],

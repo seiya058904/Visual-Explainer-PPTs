@@ -4,7 +4,7 @@ Date: 2026-10-28. G0: passed with documented legacy findings; not a deck accepta
 
 - Official source: https://github.com/op7418/guizang-ppt-skill
 - Official main: `c91369c449d34755d320a8b81d0734000d99d1ab`, rechecked with git ls-remote.
-- Runtime-selected root: `D:/xia zai/AI project/ppt/.codex/skills/guizang-ppt-skill`.
+- Runtime-selected root: `.codex/skills/guizang-ppt-skill`.
 - Before / after: same upstream content; no install or upgrade performed.
 - Full official archive comparison: 41 files present, 10 byte-identical and 31 differing only in CRLF/LF. No substantive differences. This is a file installation, not an independent checkout; parent repository HEAD is not a skill SHA.
 - SKILL.md and current checklist, presenter, layouts A/B and image guidance read from that root. The isolated worktree continues using this explicit external root.
