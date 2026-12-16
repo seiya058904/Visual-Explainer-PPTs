@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://seiya058904.github.io/Visual-Explainer-PPTs/">
-    <img src="docs/readme-cover.svg" width="100%" alt="VISUAL EXPLAINERS — illustrated project cover" />
+    <img src="docs/readme-cover.svg" width="100%" alt="Visual Explainer PPTs — Circle, triangle and square overlap to reveal a fourth shape." />
   </a>
 </p>
 
